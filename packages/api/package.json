@@ -1,0 +1,28 @@
+{
+  "name": "@starship-themer/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@orpc/server": "catalog:",
+    "@orpc/client": "catalog:",
+    "@orpc/openapi": "catalog:",
+    "@orpc/zod": "catalog:",
+    "next": "^16.0.10",
+    "dotenv": "catalog:",
+    "zod": "catalog:",
+    "@starship-themer/auth": "workspace:*",
+    "@starship-themer/db": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "@starship-themer/config": "workspace:*"
+  }
+}

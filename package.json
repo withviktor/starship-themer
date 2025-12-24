@@ -1,0 +1,36 @@
+{
+  "name": "starship-themer",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "check": "biome check --write .",
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "db:push": "turbo -F @starship-themer/db db:push",
+    "db:studio": "turbo -F @starship-themer/db db:studio",
+    "db:generate": "turbo -F @starship-themer/db db:generate",
+    "db:migrate": "turbo -F @starship-themer/db db:migrate",
+    "db:start": "turbo -F @starship-themer/db db:start",
+    "db:watch": "turbo -F @starship-themer/db db:watch",
+    "db:stop": "turbo -F @starship-themer/db db:stop",
+    "db:down": "turbo -F @starship-themer/db db:down"
+  },
+  "dependencies": {
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "turbo": "^2.6.3",
+    "@biomejs/biome": "^2.2.0",
+    "typescript": "catalog:",
+    "@types/node": "^22.13.11"
+  },
+  "packageManager": "pnpm@10.22.0"
+}
